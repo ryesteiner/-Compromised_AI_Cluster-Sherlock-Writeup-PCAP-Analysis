@@ -130,12 +130,3 @@ The following sequence reflects the analyst's account of their workflow, support
 5. **Expand from discovery to execution activity.** I identified `whoami` in the API job records as user-context discovery. Reviewing other jobs revealed a reverse-shell entrypoint directed at `52.150.25.174:1337`.
 6. **Pivot and recover content.** I filtered by the reverse-shell destination and investigated related activity, identifying a file-retrieval operation and the associated address. I used Wireshark's HTTP object export feature to save recovered content locally and inspect its message. This was extraction from the capture, not a fresh download from a live endpoint.
 
-**Remaining verification:** link the exported object to its originating response and file-read job, confirm the retrieval address, and reconcile the analyst's recalled filename `secrets.txt` with the request transcription `/home/secret.txt`. Working details and remaining questions are in [the analyst notes](ANALYST-NOTES.md).
-
-A detailed [evidence register](EVIDENCE.md) records the screenshots, their support for each finding, and verification gaps. Seven cropped screenshot derivatives are included in `assets/` beside the findings they support. Original screenshots remain unchanged outside this draft. Challenge answer pages and lab credentials are excluded; nothing has been published to GitHub.
-
-## Limitations and publication status
-
-This is a screenshot-based draft, not a verified PCAP re-analysis. The analyst no longer has the original PCAP or exported content, so missing packet-level links cannot currently be reproduced. No filters, capture statistics, first-seen times, packet totals, CVE applicability, or actor attribution have been independently tested. Challenge-accepted answers are recorded separately in the evidence register and are not presented as independently reproduced findings.
-
-Before publication: confirm the Sherlock title and applicable write-up permissions, resolve outstanding reasoning and transcription questions where the screenshots allow, and review the included image crops. Packet-level gaps must remain explicit unless the capture becomes available again. Remove this draft notice only after those checks.
