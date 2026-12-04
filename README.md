@@ -6,7 +6,7 @@ Network traffic analysis · Wireshark · HTTP stream analysis · Incident docume
 
 ## Executive summary
 
-Reviewed evidence from a simulated Ray AI-cluster investigation shows command-oriented job submissions, a reverse-shell payload, and shell output reporting root privileges. An additional job requested access to `/home/secret.txt`. These artifacts support an assessment of command execution and attempted file access in the lab environment. A separate screenshot shows recovered text, but the underlying network response and export steps still need to be linked before this report treats file-content recovery as independently validated packet evidence.
+Reviewed evidence from a simulated Ray AI-cluster investigation shows command-oriented job submissions, a reverse-shell payload, and shell output reporting root privileges. An additional job requested access to `secret.txt`. These artifacts support an assessment of command execution and attempted file access in the lab environment. A separate screenshot shows recovered text, but the underlying network response and export steps still need to be linked before this report treats file-content recovery as independently validated packet evidence.
 
 The case study demonstrates interpretation of application-layer traffic and translation of technical observations into defensible security findings. Its scope is the supplied screenshots, not an independent re-analysis of the original capture.
 
