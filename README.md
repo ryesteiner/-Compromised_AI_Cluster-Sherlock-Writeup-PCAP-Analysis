@@ -2,7 +2,7 @@
 
 Network traffic analysis · Wireshark · HTTP stream analysis · Incident documentation
 
-> Portfolio case study based on a Hack The Box Sherlock lab. Draft reconstructed from analyst screenshots and the analyst’s account; not a production incident. Sherlock title remains to be confirmed. Contains lab spoilers.
+> Portfolio case study based on a Hack The Box Sherlock lab: Compromised_Ai_Cluster
 
 ## Executive summary
 
